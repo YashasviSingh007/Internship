@@ -1,0 +1,86 @@
+candidate_id,candidate_name,Phone,Email,agent,token_date,token_status,lead_source,lead_created_date,Enrolled,loan_one_shot,state,Payment_status,lead_created_month,month_name
+DELX-641240,Alok Singh Rathore,8197875911,aloksinghrathore@gmail.com,Zoya Zamal,2024-12-12,Active ,Facebook,2024-06-12,Enroled,One shot,Telangana,Paid,June,December
+DELX-379891,Amit Munjal,9811117110,amitmunjal@gmail.com,Sangeeta Haldar,2024-02-10,Active ,Facebook,2024-07-21,Enroled,Partial,Haryana,Paid,July,February
+DELX-237805,Kanika Gussain,9711911111,kanikagussain@gmail.com,Farakhuddin Khan,2024-07-06,Drop,Linkedin,2024-07-21,Not Enrolled,Not taken,Gujarat,Unpaid,July,July
+DELX-230782,Shubham Bisht,7610111198,shubhambisht@gmail.com,Harshita,2024-07-06,Active ,LinkedIn,2024-07-21,Enroled,One shot,Madhya Pradesh,Paid,July,July
+DELX-691413,Gauri Shankar Soni,8101011610,gaurishankarsoni@gmail.com,Zoya Zamal,2024-07-06,Active ,LinkedIn,2024-07-21,Not Enrolled,Not taken,West Bengal,Unpaid,July,July
+DELX-189068,Saurabh Saini,8080517119,saurabhsaini@gmail.com,Akshay Manhas,2024-05-05,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,West Bengal,Unpaid,July,May
+DELX-299603,Snehashis Ghosh,8119006657,snehashisghosh@gmail.com,Harshita,2024-05-05,Active ,Referral Sites,2024-07-21,Enroled,Loan,Madhya Pradesh,Paid,July,May
+DELX-279950,Prashant Sharma,7099789601,prashantsharma@gmail.com,Sangeeta Haldar,2024-03-07,Active ,LinkedIn,2024-07-21,Enroled,Loan,Gujarat,Paid,July,March
+DELX-170713,Pratyush Pandit,7155155895,pratyushpandit@gmail.com,Monika Panchal,2024-03-07,Active ,LinkedIn,2024-07-21,Enroled,Partial,Bihar,Paid,July,March
+DELX-194252,Saurabh Sarasar,8109086861,saurabhsarasar@gmail.com,Monalisa  Das,2024-02-12,Active ,Facebook,2024-07-21,Enroled,One shot,Punjab,Paid,July,February
+BLRX-103622,Lynellle Fernandes,9001195911,lynelllefernandes@gmail.com,Sangeeta Haldar,2024-02-10,Drop,LinkedIn,2024-07-21,Not Enrolled,Not taken,Himachal Pradesh,Unpaid,July,February
+DELX-512812,Parth Bhargava,7711988910,parthbhargava@gmail.com,Zoya Zamal,2025-02-01,Drop,DWA,2024-07-21,Not Enrolled,Not taken,Madhya Pradesh,Unpaid,July,February
+DELX-290981,Sagar Tiwarekar,8655979779,sagartiwarekar@gmail.com,Vaishali Phalke,2025-02-01,Active ,Futurense IITJ-MBA.Tech- Main Page,2024-07-07,Enroled,One shot,Maharashtra,Paid,July,February
+DELX-939219,Rohit Gosain,7880071188,rohitgosain@gmail.com,Akshay Manhas,2025-02-01,Active ,Facebook,2024-07-21,Enroled,One shot,Madhya Pradesh,Paid,July,February
+DELX-972754,Jai Mantri,8109987111,jaimantri@gmail.com,Vinti,2025-02-01,Active ,Referral Sites,2024-07-12,Not Enrolled,Partial,Haryana,Unpaid,July,February
+DELX-217400,Sachit Anand,8110101911,sachitanand@gmail.com,Payal Gupta,2024-04-12,Drop,LinkedIn,2024-07-21,Not Enrolled,Not taken,Punjab,Unpaid,July,April
+DELX-421936,Mohamed Ajith Iqbal,7119111181,mohamedajithiqbal@gmail.com,Sangeeta Haldar,2024-10-12,Active ,LinkedIn,2024-07-21,Enroled,Partial,International,Paid,July,October
+DELX-146891,Sourav Rakshit,7001976618,souravrakshit@gmail.com,Rishi Joshi,2025-10-01,Active ,LinkedIn,2024-01-02,Not Enrolled,Not taken,West Bengal,Unpaid,January,October
+DELX-804378,Ashish Ranjan Tiwari,7171975688,ashishranjantiwari@gmail.com,Rishi Joshi,2025-10-01,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,Orissa,Unpaid,July,October
+DELX-333492,Pradeep Singh,8506881771,pradeepsingh@gmail.com,Rupanshi Shekhawat,2025-10-01,Active ,Database,2024-12-08,Enroled,Partial,Gujarat,Paid,December,October
+DELX-200861,Altamash Ateeque,8981111119,altamashateeque@gmail.com,Sangeeta Haldar,2025-03-01,Active ,LinkedIn,2024-09-12,Enroled,Partial,Rajasthan,Paid,September,March
+DELX-739527,Arpit Jain,6167510060,arpitjain@gmail.com,Sangeeta Haldar,2025-03-01,Active ,LinkedIn,2024-08-12,Enroled,One shot,Madhya Pradesh,Paid,August,March
+DELX-690813,Vishal Singh Rathore,9557616100,vishalsinghrathore@gmail.com,Zoya Zamal,2025-03-01,Active ,Facebook,2024-07-21,Enroled,Partial,Rajasthan,Paid,July,March
+DELX-249282,Pranava Raghava G,8118618871,pranavaraghavag@gmail.com,Monalisa  Das,2025-03-01,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,Karnataka,Unpaid,July,March
+DELX-829497,Prince Sharma,8668158507,princesharma@gmail.com,Vinti,2025-03-01,Active ,Facebook,2024-07-21,Enroled,Partial,Maharashtra,Paid,July,March
+DELX-290591,Sankaran Subramanian,9790117116,sankaransubramanian@gmail.com,Payal Gupta,2025-03-01,Active ,LinkedIn,2024-08-07,Enroled,One shot,Telangana,Paid,August,March
+DELX-204495,Yash Gupta,8076051879,yashgupta@gmail.com,Kumar  Rohit,2024-12-05,Drop,Linkedin,2024-07-21,Not Enrolled,Not taken,Orissa,Unpaid,July,December
+DELX-208894,Karthik Chetty,9015065156,karthikchetty@gmail.com,Akshay Manhas,2024-04-11,Active ,Linkedin,2024-07-21,Enroled,Loan,Andhra Pradesh,Paid,July,April
+DELX-186747,Gaurav Shinde,8169855951,gauravshinde@gmail.com,Monika Panchal,2024-06-11,Drop,N-DB,2024-07-21,Not Enrolled,Not taken,Maharashtra,Unpaid,July,June
+DELX-253576,Dheeraj Joshi,9669117676,dheerajjoshi@gmail.com,Vinti,2024-09-11,Active ,Facebook,2024-11-06,Enroled,One shot,Madhya Pradesh,Paid,November,September
+BLRX-125546,Mayank Srivastava,7501708151,mayanksrivastava@gmail.com,Simran Rana,2024-09-11,Active ,Facebook,2024-07-21,Enroled,One shot,Delhi,Paid,July,September
+DELX-219537,Narendrakumar C,7018111819,narendrakumarc@gmail.com,Harshita,2024-09-11,Active ,LinkedIn,2024-07-21,Enroled,Loan,Tamil Nadu,Paid,July,September
+DELX-455596,Gopalakrishnan S,9911616801,gopalakrishnans@gmail.com,Monalisa  Das,2024-09-11,Drop,Direct Traffic,2024-07-21,Not Enrolled,Not taken,Tamil Nadu,Unpaid,July,September
+DELX-853320,Sharanappa Muchlambe,9915158765,sharanappamuchlambe@gmail.com,Vinti,2025-10-01,Active ,DWA,2025-08-01,Enroled,One shot,Karnataka,Paid,August,October
+DELX-956990,Abhay Tiwari,9999810616,abhaytiwari@gmail.com,Zoya Zamal,2025-10-01,Drop,LinkedIn,2024-07-21,Not Enrolled,Not taken,Delhi,Unpaid,July,October
+DELX-213615,Vivek Kumar,8588870111,vivekkumar@gmail.com,Vinti,2025-10-01,Drop,Facebook,2024-12-11,Not Enrolled,Not taken,Delhi,Unpaid,December,October
+DELX-155321,Sofers Paul Durai Alexander,7010851196,soferspaulduraialexander@gmail.com,Zoya Zamal,2025-10-01,Active ,Facebook,2024-11-11,Enroled,Partial,Tamil Nadu,Paid,November,October
+DELX-910429,Amandeep Parmar,9819611071,amandeepparmar@gmail.com,Farakhuddin Khan,2024-07-10,Active ,Facebook,2024-04-10,Enroled,One shot,Madhya Pradesh,Paid,April,July
+DELX-563783,Jeet Chhaniara,9869118099,jeetchhaniara@gmail.com,Monika Panchal,2024-07-10,Active ,LinkedIn,2024-06-12,Enroled,Loan,Maharashtra,Paid,June,July
+DELX-938260,Debanjan Banerjee,8617878811,debanjanbanerjee@gmail.com,Akshay Manhas,2024-07-10,Active ,LinkedIn,2024-07-21,Enroled,One shot,Karnataka,Paid,July,July
+DELX-220568,Aditya Singh,9971009115,adityasingh@gmail.com,Monalisa  Das,2024-07-10,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,Uttar Pradesh,Unpaid,July,July
+DELX-172783,Pranav R,6161861669,pranavr@gmail.com,Rupanshi Shekhawat,2024-11-11,Drop,Facebook,2024-03-11,Not Enrolled,Not taken,Karnataka,Unpaid,March,November
+DELX-661611,Rakshit Gairola,9611111711,rakshitgairola@gmail.com,Akshay Manhas,2024-11-11,Active ,Facebook,2024-07-21,Enroled,Partial,Uttaranchal,Paid,July,November
+DELX-406242,Ankur Sharma,9895991561,ankursharma@gmail.com,Vinti,2025-03-01,Active ,Facebook,2024-03-12,Not Enrolled,Not taken,Gujarat,Unpaid,March,March
+DELX-297650,Kshitij Lalsare,8116109868,kshitijlalsare@gmail.com,Monalisa  Das,2025-03-01,Active ,Facebook,2024-07-21,Enroled,Partial,Maharashtra,Paid,July,March
+DELX-850048,Anant Bajpai,9560117011,anantbajpai@gmail.com,Simran Rana,2025-03-01,Active ,Referral Sites,2024-08-10,Enroled,One shot,Karnataka,Paid,August,March
+DELX-789809,Narayan TR,9600119071,narayantr@gmail.com,Monalisa  Das,2024-12-12,Active ,Quick Add,2024-09-11,Enroled,Partial,Tamil Nadu,Paid,September,December
+DELX-471936,Arvind Gopakrishnan,9971019151,arvindgopakrishnan@gmail.com,Rishi Joshi,2024-12-12,Active ,DWA,2024-07-21,Enroled,Partial,Uttar Pradesh,Paid,July,December
+DELX-753449,Sriram Sundaresan,8071017161,sriramsundaresan@gmail.com,Monalisa  Das,2024-12-12,Active ,Direct Traffic,2024-07-21,Enroled,Loan,Tamil Nadu,Paid,July,December
+DELX-290426,Rohith Velumani,9111761916,rohithvelumani@gmail.com,Zoya Zamal,2024-12-12,Active ,Facebook,2024-07-21,Enroled,One shot,Tamil Nadu,Paid,July,December
+DELX-583359,Sahil Saini,7818587158,sahilsaini@gmail.com,Monika Panchal,2024-04-11,Active ,Facebook,2024-11-10,Enroled,One shot,Delhi,Paid,November,April
+DELX-672291,Arka Ghosal,9175711791,arkaghosal@gmail.com,Sangeeta Haldar,2024-02-12,Active ,Direct Traffic,2024-07-21,Enroled,One shot,Orissa,Paid,July,February
+DELX-325478,Jayant Pratap Singh,9150975181,jayantpratapsingh@gmail.com,Simran Rana,2025-03-01,Active ,Facebook,2024-04-12,Enroled,One shot,Uttar Pradesh,Paid,April,March
+DELX-592339,Sudhanshu Katiyar,9015058111,sudhanshukatiyar@gmail.com,Monalisa  Das,2025-04-01,Active ,Facebook,2024-07-21,Enroled,Partial,Uttar Pradesh,Paid,July,April
+DELX-266252,Mohneesh Choudhary,9891811111,mohneeshchoudhary@gmail.com,Payal Gupta,2025-04-01,Active ,Facebook,2024-06-10,Enroled,One shot,Rajasthan,Paid,June,April
+DELX-424936,Vijay Singh,8076010101,vijaysingh@gmail.com,Simran Rana,2025-04-01,Active ,Facebook,2024-07-21,Not Enrolled,One shot,Maharashtra,Unpaid,July,April
+DELX-278505,Sarat Unnithan,9186117111,saratunnithan@gmail.com,Sangeeta Haldar,2025-04-01,Active ,LinkedIn,2024-07-21,Not Enrolled,One shot,Rajasthan,Unpaid,July,April
+DELX-305247,Vishwa Bandhu Trehan,9860910108,vishwabandhutrehan@gmail.com,Simran Rana,2024-08-12,Active ,Facebook,2024-03-12,Enroled,Partial,Haryana,Paid,March,August
+DELX-773811,Rinkesh Ravi,8797179787,rinkeshravi@gmail.com,Akshay Manhas,2024-04-12,Active ,B.Tech 19-20 Grad,2024-07-21,Enroled,Partial,Uttar Pradesh,Paid,July,April
+DELX-574905,Gulimi Raghu Manikanta,9966911565,gulimiraghumanikanta@gmail.com,Monalisa  Das,2024-04-12,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,Andhra Pradesh,Unpaid,July,April
+DELX-148611,Varun Sood,7189919178,varunsood@gmail.com,Simran Rana,2024-05-12,Active ,Facebook,2024-07-21,Enroled,One shot,Haryana,Paid,July,May
+DELX-747835,Aayush Mathur,9111719991,aayushmathur@gmail.com,Akshay Manhas,2025-09-01,Active ,Facebook,2024-07-21,Enroled,Not taken,Rajasthan,Paid,July,September
+DELX-213813,Ajitabh Singh,9581117051,ajitabhsingh@gmail.com,Farakhuddin Khan,2024-12-12,Drop,UNI Brochure Download,2024-01-12,Not Enrolled,Not taken,West Bengal,Unpaid,January,December
+DELX-774937,Somesh Yadav,6188911816,someshyadav@gmail.com,Vinti,2024-08-11,Active ,Facebook,2024-07-21,Enroled,One shot,Uttar Pradesh,Paid,July,August
+DELX-174011,Smita Bhardwaj,8107150510,smitabhardwaj@gmail.com,Rupanshi Shekhawat,2024-08-11,Active ,Facebook,2024-02-12,Enroled,Loan,Maharashtra,Paid,February,August
+DELX-547085,Rinisha Mohammed,9515519161,rinishamohammed@gmail.com,Zoya Zamal,2025-04-01,Active ,LinkedIn,2024-07-21,Enroled,Partial,Karnataka,Paid,July,April
+DELX-255115,Sweta Gaurav,6101511185,swetagaurav@gmail.com,Vinti,2025-04-01,Active ,Direct Traffic,2024-10-11,Enroled,One shot,Bihar,Paid,October,April
+DELX-493528,Jalak Raval,9687151095,jalakraval@gmail.com,Sangeeta Haldar,2024-07-12,Active ,Facebook,2024-05-12,Enroled,Loan,Haryana,Paid,May,July
+DELX-938313,Gagandeep Singh Rana,8891100016,gagandeepsinghrana@gmail.com,Payal Gupta,2025-09-01,Active ,Facebook,2025-07-01,Not Enrolled,Not taken,Himachal Pradesh,Unpaid,July,September
+DELX-289901,Mayank Singla,8881117710,mayanksingla@gmail.com,Sakshi Tiwari,2024-04-10,Active ,Facebook,2024-08-07,Enroled,One shot,International,Paid,August,April
+DELX-353233,Priyanka Srivastava,7666719651,priyankasrivastava@gmail.com,Rupanshi Shekhawat,2024-01-09,Active ,UNI Brochure Download,2024-07-21,Enroled,One shot,Maharashtra,Paid,July,January
+DELX-303398,Priti Thakran,9650966511,pritithakran@gmail.com,Monalisa  Das,2024-01-09,Drop,Facebook,2024-07-21,Not Enrolled,Not taken,Haryana,Unpaid,July,January
+DELX-257338,Prachi Priyam,9886610189,prachipriyam@gmail.com,Sangeeta Haldar,2024-01-09,Active ,Facebook,2024-07-21,Enroled,One shot,Karnataka,Paid,July,January
+DELX-281966,Preeti Raj,9115091119,preetiraj@gmail.com,Monalisa  Das,2024-01-09,Active ,Database,2024-02-07,Enroled,Partial,Karnataka,Paid,February,January
+DELX-388065,Devender Kumar,9166601111,devenderkumar@gmail.com,Monika Panchal,2024-10-10,Active ,LinkedIn,2024-07-21,Enroled,One shot,Haryana,Paid,July,October
+BLRX-132372,Prasad Kulkarni,9096701699,prasadkulkarni@gmail.com,Payal Gupta,2024-12-11,Active ,Facebook,2024-07-21,Enroled,One shot,Maharashtra,Paid,July,December
+DELX-182381,Lavanya Elango,8870100111,lavanyaelango@gmail.com,Simran Rana,2024-12-11,Active ,LinkedIn,2024-07-04,Enroled,One shot,Tamil Nadu,Paid,July,December
+DELX-380080,Venkata Krishnan,6181168661,venkatakrishnan@gmail.com,Sangeeta Haldar,2024-12-11,Drop,LinkedIn,2024-07-21,Not Enrolled,Not taken,Tamil Nadu,Unpaid,July,December
+DELX-187264,Hitin Yadav,8700119115,hitinyadav@gmail.com,Vinti,2024-12-11,Active ,LinkedIn,2024-07-21,Enroled,One shot,Karnataka,Paid,July,December
+DELX-185454,Abhishek Raj,7566680057,abhishekraj@gmail.com,Rupanshi Shekhawat,2024-12-11,Active ,Facebook,2024-11-04,Enroled,One shot,Haryana,Paid,November,December
+DELX-259001,Hari Prasad,9176171750,hariprasad@gmail.com,Monika Panchal,2024-04-10,Active ,Facebook,2024-07-21,Enroled,Loan,Tamil Nadu,Paid,July,April
+BLRX-163381,Amberisch Gawaskar,7718006665,amberischgawaskar@gmail.com,Vinti,2024-04-10,Active ,Facebook,2024-07-21,Enroled,Loan,Maharashtra,Paid,July,April
+DELX-350024,Gaurav Das,8711071111,gauravdas@gmail.com,Akshay Manhas,2024-02-09,Drop,Referral Sites,2024-07-21,Not Enrolled,Not taken,Assam,Unpaid,July,February
+DELX-193394,Qazi Syed Wamiq Ali,7860997761,qazisyedwamiqali@gmail.com,Akshay Manhas,2024-02-09,Drop,LinkedIn,2024-07-21,Not Enrolled,Not taken,Delhi,Unpaid,July,February
+DELX-671190,Keshav Agarwal,9951111711,keshavagarwal@gmail.com,Monalisa  Das,2025-04-01,Active ,LinkedIn,2024-02-11,Enroled,Not taken,Assam,Paid,February,April
